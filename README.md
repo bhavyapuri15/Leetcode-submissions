@@ -42,6 +42,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [0231-power-of-two](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0231-power-of-two) |
 | [0258-add-digits](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0258-add-digits) |
 | [0263-ugly-number](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0263-ugly-number) |
+| [0326-power-of-three](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0326-power-of-three) |
 | [0371-sum-of-two-integers](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0371-sum-of-two-integers) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1344-angle-between-hands-of-a-clock) |
 | [1492-the-kth-factor-of-n](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1492-the-kth-factor-of-n) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [0206-reverse-linked-list](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0326-power-of-three) |
 | [1922-count-good-numbers](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1922-count-good-numbers) |
 ## Linked List
 |  |
