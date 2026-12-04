@@ -82,6 +82,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [3121-count-the-number-of-special-characters-ii](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3121-count-the-number-of-special-characters-ii) |
 | [3612-process-string-with-special-operations-i](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3612-process-string-with-special-operations-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3941-password-strength) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3968-maximum-manhattan-distance-after-all-moves) |
 ## Array
@@ -215,6 +216,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/2149-rearrange-array-elements-by-sign) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String Matching
 |  |
