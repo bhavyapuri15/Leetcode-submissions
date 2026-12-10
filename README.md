@@ -519,4 +519,8 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0128-longest-consecutive-sequence) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
