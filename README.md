@@ -522,6 +522,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0176-second-highest-salary) |
 | [0577-employee-bonus](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0620-not-boring-movies) |
