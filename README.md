@@ -526,5 +526,6 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [0584-find-customer-referee](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1068-product-sales-analysis-i) |
+| [1075-project-employees-i](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1075-project-employees-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
