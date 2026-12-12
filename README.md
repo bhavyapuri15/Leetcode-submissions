@@ -531,4 +531,5 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [1251-average-selling-price](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1934-confirmation-rate](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1934-confirmation-rate) |
 <!---LeetCode Topics End-->
