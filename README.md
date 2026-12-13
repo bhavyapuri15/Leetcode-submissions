@@ -74,6 +74,7 @@ A collection of LeetCode questions solved by me - Created using [LeetHub v2](htt
 | [0402-remove-k-digits](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/0402-remove-k-digits) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1189-maximum-number-of-balloons) |
+| [1844-replace-all-digits-with-characters](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhavyapuri15/Leetcode-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1903-largest-odd-number-in-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/bhavyapuri15/Leetcode-submissions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word) |
